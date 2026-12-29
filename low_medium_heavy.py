@@ -1,8 +1,3 @@
-"""
-Output: printed table + evaluation_results.csv + evaluation_results.md (paste into README),
-plus 5 example pictures (noisy | denoised, with PSNR) in the folder 256_test/.
-Needs: torch, torchmetrics, opencv-python, numpy, pillow
-"""
 import csv
 import time
 from pathlib import Path
